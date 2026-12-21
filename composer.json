@@ -22,7 +22,7 @@
     }
   ],
   "require": {
-    "php": ">=8.2",
+    "php": ">=8.3",
     "nette/di": "^3.1.9",
     "symfony/event-dispatcher": "^6.4.3 || ^7.0.3 || ^8.0.0"
   },
@@ -34,7 +34,7 @@
     "latte/latte": "^3.0.13",
     "nette/application": "^3.1.10",
     "nette/http": "^3.2.1",
-    "nette/security": "^3.1.7"
+    "nette/security": "^3.2.5"
   },
   "conflict": {
     "latte/latte": "<3.0.13"

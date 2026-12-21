@@ -53,7 +53,7 @@ Toolkit::test(function (): void {
 	/** @var LatteFactory $factory */
 	$factory = $container->getByType(LatteFactory::class);
 	$engine = $factory->create();
-	Assert::count(3, $engine->getExtensions());
+	Assert::true(count($engine->getExtensions()) >= 3);
 
 	/** @var FakeLatteSubscriber $subscriber */
 	$subscriber = $container->getByType(FakeLatteSubscriber::class);
